@@ -1,3 +1,4 @@
+
 // Get HTML elements
 
 const menuIcon = document.getElementById("menuIcon");

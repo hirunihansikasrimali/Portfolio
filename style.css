@@ -1,3 +1,4 @@
+
 /* General Settings */
 
 * {
@@ -8,7 +9,19 @@
 }
 
 body {
-    background: #080808;
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(255, 32, 32, 0.08),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 85% 70%,
+            rgba(255, 32, 32, 0.06),
+            transparent 30%
+        ),
+        #080808;
+
     color: white;
     font-family: Arial, sans-serif;
 }
@@ -23,6 +36,7 @@ header {
     top: 0;
     z-index: 1000;
     border-bottom: 1px solid #252525;
+    box-shadow: 0 5px 20px rgba(255, 32, 32, 0.08);
 }
 
 .navbar {
@@ -131,6 +145,7 @@ header {
     background: transparent;
     color: #ff2020;
     transform: translateY(-3px);
+    box-shadow: 0 0 20px rgba(255, 32, 32, 0.3);
 }
 
 .btn-outline {
@@ -155,28 +170,41 @@ header {
 
 .social-icons a:hover {
     color: #ff2020;
+    transform: translateY(-5px);
 }
 
 
-/* Profile Icon */
+/* Profile Photo */
 
 .profile-container {
     text-align: center;
 }
 
 .profile-icon {
-    width: 230px;
-    height: 230px;
+    width: 260px;
+    height: 260px;
     border-radius: 50%;
-    background: #171717;
-    border: 5px solid #ff2020;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 100px;
-    color: #ff2020;
-    box-shadow: 0 0 35px rgba(255, 32, 32, 0.25);
-    margin-bottom: 20px;
+    overflow: hidden;
+    border: 4px solid #ff2020;
+    margin: 0 auto 20px;
+
+    box-shadow:
+        0 0 15px rgba(255, 32, 32, 0.5),
+        0 0 35px rgba(255, 32, 32, 0.3),
+        0 0 65px rgba(255, 32, 32, 0.15);
+
+    transition: 0.4s;
+}
+
+.profile-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-icon:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 40px rgba(255, 32, 32, 0.7);
 }
 
 .profile-container h3 {
@@ -206,7 +234,7 @@ header {
 }
 
 
-/* About */
+/* About Section */
 
 .about-content {
     max-width: 750px;
@@ -215,6 +243,13 @@ header {
     background: #151515;
     border-left: 4px solid #ff2020;
     border-radius: 8px;
+
+    box-shadow: 0 0 25px rgba(255, 32, 32, 0.12);
+    transition: 0.3s;
+}
+
+.about-content:hover {
+    box-shadow: 0 0 30px rgba(255, 32, 32, 0.25);
 }
 
 .about-content p {
@@ -237,6 +272,8 @@ header {
     border-radius: 8px;
     border: 1px solid #292929;
     transition: 0.3s;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
 }
 
 .skill-card i {
@@ -248,6 +285,7 @@ header {
 .skill-card:hover {
     border-color: #ff2020;
     transform: translateY(-7px);
+    box-shadow: 0 0 25px rgba(255, 32, 32, 0.25);
 }
 
 
@@ -265,11 +303,14 @@ header {
     border-radius: 8px;
     border: 1px solid #292929;
     transition: 0.3s;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
 }
 
 .project-card:hover {
     border-color: #ff2020;
     transform: translateY(-7px);
+    box-shadow: 0 0 30px rgba(255, 32, 32, 0.3);
 }
 
 .project-card i {
@@ -311,6 +352,7 @@ footer {
     text-align: center;
     color: #888;
     line-height: 2;
+    border-top: 1px solid #252525;
 }
 
 footer span {
@@ -356,7 +398,6 @@ footer span {
     .profile-icon {
         width: 170px;
         height: 170px;
-        font-size: 75px;
     }
 
     .home-buttons,
@@ -372,4 +413,4 @@ footer span {
     .section {
         padding: 60px 7%;
     }
-}v
+}
